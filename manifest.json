@@ -1,0 +1,10 @@
+{
+  "name": "Lịch Âm Dương Việt Nam",
+  "short_name": "Lịch Âm",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f0e2",
+  "theme_color": "#8f1d1d"
+}
